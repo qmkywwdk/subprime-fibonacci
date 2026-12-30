@@ -1,0 +1,20 @@
+moduli=[3] M=3 states=9 forever-states=0 (0.0%) max finite prime-run=3
+moduli=[5] M=5 states=25 forever-states=4 (16.0%) max finite prime-run=4
+moduli=[7] M=7 states=49 forever-states=0 (0.0%) max finite prime-run=7
+moduli=[11] M=11 states=121 forever-states=20 (16.5%) max finite prime-run=9
+moduli=[13] M=13 states=169 forever-states=84 (49.7%) max finite prime-run=6
+moduli=[17] M=17 states=289 forever-states=144 (49.8%) max finite prime-run=8
+moduli=[19] M=19 states=361 forever-states=36 (10.0%) max finite prime-run=17
+moduli=[23] M=23 states=529 forever-states=0 (0.0%) max finite prime-run=23
+moduli=[29] M=29 states=841 forever-states=448 (53.3%) max finite prime-run=13
+moduli=[31] M=31 states=961 forever-states=60 (6.2%) max finite prime-run=29
+combined up to 3: forever fraction=0.0000%
+combined up to 5: forever fraction=0.0000%
+combined up to 7: forever fraction=0.0000%
+combined up to 11: forever fraction=0.0000%
+combined up to 13: forever fraction=0.0000%
+combined up to 17: forever fraction=0.0000%
+combined up to 19: forever fraction=0.0000%
+combined up to 23: forever fraction=0.0000%
+combined up to 29: forever fraction=0.0000%
+combined up to 31: forever fraction=0.0000%

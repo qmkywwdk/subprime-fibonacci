@@ -6,7 +6,7 @@ import itertools
 
 def Mf(a, b):
     return ((2*b + 2*a + 4*a*b)/3, (a + 2*a*b - 2*b)/3,
-            (2*b - a - 2*a*b)/3, (a + b - a*b)/3)
+            (2*a - b - 2*a*b)/3, (a + b - a*b)/3)
 
 
 def Ff(h, g, a1, b1, a2, b2):
@@ -21,7 +21,7 @@ def Ff(h, g, a1, b1, a2, b2):
 
 def Mex(a, b):
     return ((2*b + 2*a + 4*a*b)/3, (a + 2*a*b - 2*b)/3,
-            (2*b - a - 2*a*b)/3, (a + b - a*b)/3)
+            (2*a - b - 2*a*b)/3, (a + b - a*b)/3)
 
 
 def Fex(h, g, a1, b1, a2, b2):

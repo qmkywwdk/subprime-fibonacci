@@ -1,3 +1,13 @@
+> **Correction (2027-01-01):** the audit below was wrong. The matrix
+> entry10 in our scripts had alpha/beta swapped
+> ((2*beta - alpha - 2*alpha*beta)/3 instead of
+> (2*alpha - beta - 2*alpha*beta)/3). With the fix, re-running
+> `audit_2run_fast.py` over all 524288 boxes gives exactly the
+> 2 survivors the original claim states, with no h-refinement
+> needed. There is no presentation gap; our objection on Cairn
+> Commons was correctly rejected. The original text is kept below
+> for the record.
+
 # Audit of Cairn Commons C-153 (no two-even-term cycle)
 
 Claim: no nonconstant subprime Fibonacci cycle on positive integers has

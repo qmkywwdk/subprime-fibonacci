@@ -16,11 +16,11 @@ def M(alpha, beta):
     # [[2p+2q+4, q+2-2p],[2q-p-2, q+p-1]]/(3pq)
     # entry00 = (2/q + 2/p + 4/(pq))/3 = (2 beta + 2 alpha + 4 alpha beta)/3
     # entry01 = (1/p + 2/(pq) - 2/q)/3 = (alpha + 2 alpha beta - 2 beta)/3
-    # entry10 = (2/q - 1/p - 2/(pq))/3 = (2 beta - alpha - 2 alpha beta)/3
+    # entry10 = (2/p - 1/q - 2/(pq))/3 = (2 alpha - beta - 2 alpha beta)/3
     # entry11 = (1/p + 1/q - 1/(pq))/3 = (alpha + beta - alpha beta)/3
     return ((2*beta + 2*alpha + 4*alpha*beta)/3,
             (alpha + 2*alpha*beta - 2*beta)/3,
-            (2*beta - alpha - 2*alpha*beta)/3,
+            (2*alpha - beta - 2*alpha*beta)/3,
             (alpha + beta - alpha*beta)/3)
 
 
